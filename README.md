@@ -1,7 +1,18 @@
 # 💫 About Me:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amitjustfiles11/amitjustfiles11/main/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amitjustfiles11/amitjustfiles11/main/banner-light.svg">
+    <img alt="Amit banner" src="https://raw.githubusercontent.com/amitjustfiles11/amitjustfiles11/main/banner-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  💻 C++ Developer &nbsp;•&nbsp; 🌐 Web Development Learner &nbsp;•&nbsp; 🔐 Cybersecurity Enthusiast &nbsp;•&nbsp; 🚀 Building projects every day
+</p>
 
 
-
+\
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=250&section=header&text=Amit%20&fontSize=65&fontColor=030303&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%20|%20Developer&descAlignY=55"/>
 </p>
