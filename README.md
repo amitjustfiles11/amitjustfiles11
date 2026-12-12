@@ -1,19 +1,7 @@
 # 💫 About Me:
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=janedoe&show_icons=true&theme=tokyonight&hide_border=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=janedoe&show_icons=true&theme=default&hide_border=true">
-  <img alt="GitHub stats for janedoe" src="https://github-readme-stats.vercel.app/api?username=janedoe&show_icons=true&hide_border=true">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg">
-  <img alt="developer & ui-ux  / cybersecurity" src="./assets/logo-light.svg" width="320">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/janedoe/janedoe/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/janedoe/janedoe/output/snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/janedoe/janedoe/output/snake.svg">
-</picture>
+
+
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=250&section=header&text=Amit%20&fontSize=65&fontColor=030303&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%20|%20Developer&descAlignY=55"/>
 </p>
